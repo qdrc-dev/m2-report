@@ -10,6 +10,7 @@
 Nils Konradsson \
 Abdalla Nasreldin\
 Abdulsalam Alkalash\
+André Angeria\ 
 // (add your names here) \
 Luleå University of Technology
 
@@ -76,7 +77,7 @@ invested 12.8 Billion SEK (CAPEX) in expenditures. Even with 12.8 Billion SEK in
 expenditures into its infrastructure, Telia ended 2025 with 9.3 Billion SEK in
 free cash flow. 2025 is the first time in several years Telia managed to cover
 the entire shareholder dividend and with the strong results the company is
-proposing to increase the dividend.
+proposing to increase the dividend (Telia Company 2026a).
 
 The company traces its roots to the Swedish government agency Televerket, which
 had a state-endorsed monopoly on landline (and later mobile) telephony within
@@ -341,3 +342,5 @@ U.S. Department of Justice. (2017, September 21). _Global telecommunications com
 World Benchmarking Alliance. (n.d.-a). _Digital Inclusion Benchmark_. https://www.worldbenchmarkingalliance.org/benchmark/digital-inclusion-benchmark
 
 World Benchmarking Alliance. (n.d.-b). _Telia: ACT Core_. https://www.worldbenchmarkingalliance.org/company/telia?benchmark_id=ACO&order_mas=desc&sort_mas=company_name
+
+
