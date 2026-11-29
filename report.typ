@@ -123,7 +123,7 @@ often harms the climate. Engwall et al. (2017, p. 443) describe the circular
 economy as treating waste as a raw material. Telia therefore needs to work with
 reuse, refurbishment and recycling.
 
-*Corruption and social responsibiliy.* Telia is directly one of the largest
+*Corruption and social responsibility.* Telia is directly one of the largest
 telecom/mobile operators by consumer base in the Nordic countries, not counting
 the numerous operators which partially or entirely use its mobile network for
 their own customers through roaming. This places the company in a highly
@@ -140,6 +140,15 @@ breaches can harm customers, while network disruptions can affect access to
 important services (Telia Company, 2026a). The company therefore needs to
 protect personal data, manage security risks and report incidents promptly to
 regulators when required (Post- och telestyrelsen, 2026).
+
+*Digital inclusion.* Telia sells the connections and services that people need
+to take part in modern society, so who gets left out of them matters. SDG 9
+includes a target on increasing access to information and communications
+technology and affordable internet access, although it is aimed at the least
+developed countries (United Nations, n.d.-d). Telia works in the Nordic and
+Baltic countries, where most people are already online, so the challenge is
+more likely about affordability, skills and reaching people who use digital
+services less.
 
 #pagebreak()
 
@@ -322,6 +331,8 @@ United Nations. (n.d.-a). _Goal 7: Ensure access to affordable, reliable, sustai
 United Nations. (n.d.-b). _Goal 12: Ensure sustainable consumption and production patterns_. https://sdgs.un.org/goals/goal12
 
 United Nations. (n.d.-c). _Goal 16: Promote peaceful and inclusive societies for sustainable development, provide access to justice for all and build effective, accountable and inclusive institutions at all levels_. https://sdgs.un.org/goals/goal16
+
+United Nations. (n.d.-d). _Goal 9: Build resilient infrastructure, promote inclusive and sustainable industrialization and foster innovation_. https://sdgs.un.org/goals/goal9
 
 United Nations Global Compact. (n.d.). _Telia Company_ [Participant profile]. https://unglobalcompact.org/what-is-gc/participants/18662-Telia-Company
 
