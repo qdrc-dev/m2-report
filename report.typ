@@ -7,10 +7,10 @@
 // TODO figure out why this doesn't work on Macs
 = Analysis of Telia From a Sustainability Perspective
 
-Nils Konradsson \
+Nils Konradsson, nilkon-5@student.ltu.se, 060416 \
 Abdalla Nasreldin\
 Abdulsalam Alkalash\
-André Angeria\ 
+André Angeria, andang-1@student.ltu.se, 010718 \ 
 // (add your names here) \
 Luleå University of Technology
 
