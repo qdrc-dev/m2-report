@@ -8,7 +8,7 @@
 = Analysis of Telia From a Sustainability Perspective
 
 Nils Konradsson, nilkon-5\@student.ltu.se, 060416 \
-Abdalla Nasreldin\
+Abdalla Nasreldin, abdnas-5\@student.ltu.se, 050113 \
 Abdulsalam Alkalash\
 André Angeria, andang-1\@student.ltu.se, 010718 \ 
 // (add your names here) \
