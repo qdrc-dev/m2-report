@@ -9,7 +9,7 @@
 
 Nils Konradsson, nilkon-5\@student.ltu.se, 060416 \
 Abdalla Nasreldin, abdnas-5\@student.ltu.se, 050113 \
-Abdulsalam Alkalash\
+Abdulsalam Alkalash, abdala-3\@student.ltu.se, 980103 \
 André Angeria, andang-1\@student.ltu.se, 010718 \ 
 // (add your names here) \
 Luleå University of Technology
